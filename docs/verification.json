@@ -1,0 +1,45 @@
+{
+  "visual": {
+    "christmas": true,
+    "brightness": true,
+    "snow": true,
+    "wind": true,
+    "temperature": true,
+    "time": true,
+    "palette": true,
+    "accumulation": true,
+    "quality": true,
+    "fire": true,
+    "ceremony": true
+  },
+  "stats": {
+    "fps": 0,
+    "calls": 271,
+    "triangles": 1164182,
+    "geometries": 69,
+    "textures": 11,
+    "renderer": "WebKit WebGL"
+  },
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+  "viewport": [
+    1280,
+    720
+  ],
+  "sampleCount": 30,
+  "medianRenderMs": 3.399999976158142,
+  "p90RenderMs": 4.599999904632568,
+  "jsHeapBytes": 48308112,
+  "checks": [
+    "A Christmas Eve to Remember camera and environment timeline sampled every 0.5 seconds",
+    "The Christmas Lighting Ceremony camera and environment timeline sampled every 0.5 seconds",
+    "Christmas Under the Northern Lights camera and environment timeline sampled every 0.5 seconds",
+    "Christmas Through the Storm camera and environment timeline sampled every 0.5 seconds",
+    "Christmas Morning camera and environment timeline sampled every 0.5 seconds",
+    "24 Hours of Christmas camera and environment timeline sampled every 0.5 seconds",
+    "Finding Shelter camera and environment timeline sampled every 0.5 seconds",
+    "The First Thaw camera and environment timeline sampled every 0.5 seconds",
+    "Vertical Christmas Reel camera and environment timeline sampled every 0.5 seconds",
+    "Christmas Teaser camera and environment timeline sampled every 0.5 seconds",
+    "Snow accumulation and warm-temperature melt"
+  ]
+}

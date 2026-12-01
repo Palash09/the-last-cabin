@@ -1,0 +1,1 @@
+{"name":"the-last-cabin","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build --base=./","preview":"vite preview --host 127.0.0.1","film":"node scripts/film.mjs"},"dependencies":{"three":"0.186.1"},"devDependencies":{"vite":"7.3.8","playwright-core":"1.63.0"}}
